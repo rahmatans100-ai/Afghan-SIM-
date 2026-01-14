@@ -1,2 +1,1 @@
-# Afghan-SIM-
-Website project for live deployment on Vercel
+This Project making Amir Gull Timuri 
